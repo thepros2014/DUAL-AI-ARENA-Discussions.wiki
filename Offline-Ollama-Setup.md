@@ -16,14 +16,14 @@ ollama run qwen2.5-coder:7b
 # Best reasoning & zero-day threat hunter:
 ollama run deepseek-r1:8b
 
-# Fastest execution on laptops (2.4 GB VRAM):
+# Lightweight option for laptops:
 ollama run llama3.2
 ```
 
 ## 3. Enable in DUAL-AI-ARENA
 1. Open DUAL-AI-ARENA.
 2. Toggle the **Ollama** badge in the topbar to **ON**.
-3. The Arena automatically discovers your models via `http://127.0.0.1:11434/v1`.
+3. The Arena automatically discovers your locally running models.
 4. Run unlimited autonomous battles with **zero data leaving your hardware**!
 
 ---

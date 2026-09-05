@@ -13,10 +13,10 @@
 
 ---
 
-## 3. "Failed to connect to Ollama at 127.0.0.1:11434"
+## 3. "Failed to connect to Ollama"
 - **Solution**:
   1. Open PowerShell and run `ollama serve` or `ollama list`.
-  2. Verify that your local firewall allows loopback TCP traffic on port `11434`.
+  2. Confirm that Ollama is running and available to local applications.
 
 ---
 

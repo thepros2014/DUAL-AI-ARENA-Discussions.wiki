@@ -11,7 +11,7 @@ Choose any of the three distribution options:
 - **Option C (Portable Standalone)**: Extract `DualAI-MID-Arena-v1.0.0-Windows-Portable.zip` and double-click `DualAI.Arena.exe`.
 
 > [!TIP]
-> **Process Termination Guarantee**: When you click `[X]` on the native window, all background processes and worker threads terminate instantly (`Environment.Exit(0)`).
+> **Process Termination Guarantee**: When you click `[X]` on the native window, all background processes and worker threads terminate instantly.
 
 ---
 
@@ -21,7 +21,7 @@ Upon launching for the first time:
 1. Review the commercial software license and anti-piracy notice.
 2. Enter your Company/Name, Email, and digital signature.
 3. Click **"ACCEPT, DIGITALLY SIGN & ENTER ARENA →"**.
-4. The agreement is signed and stored in your local encrypted data store using Windows DPAPI, binding your license to your hardware Machine ID (`SHA256`).
+4. The agreement is signed and stored in the application's protected local storage.
 
 ---
 
